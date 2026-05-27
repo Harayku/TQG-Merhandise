@@ -1,0 +1,80 @@
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+
+.Form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 102, 204, 0.2);
+    width: 50%;
+    margin-top: 50px;
+    position: 0;
+}
+
+.Form h1 {
+    color: black;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.btns {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.Form input,
+.Form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #b3d4fc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.Form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.Form #submitBtn{
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    width: 50%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    transition: background 0.3s ease;
+}
+
+.Form #submitBtn:hover {
+    background: #0056b3;
+}
+
+.Form #clearBtn{
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    width: 20%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    transition: background 0.3s ease;
+}
+
+.Form #clearBtn:hover {
+    background: #0056b3;
+}

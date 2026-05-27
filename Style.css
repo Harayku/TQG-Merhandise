@@ -1,0 +1,1083 @@
+/* GOOGLE FONTS LINKS AND SHI */
+/* INTER ITALIC ROMAN */
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap');
+
+* {
+    font-family: "Inter" sans-serif;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: white;
+    color: black;
+    margin: 0 auto;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 2000px;
+    margin: auto;
+}
+
+
+.nav {
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 40px;
+    align-items: center;
+    transition: .5s;
+}
+
+.nav:hover {
+    background-color: rgba(211, 211, 211, 0.978);
+}
+
+
+/* NAVIGATION BUTTONS */
+header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    color: black;
+    padding: 0px 30px;   
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Dropdown container */
+header .dropdown {
+    position: relative;
+    display: inline-block;
+    z-index: 1000; /* Ensure dropdown is above other elements */
+}
+
+/* Dropdown button */
+header .dropbtn {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    display: inline-block;
+}
+
+/* Dropdown content */
+header .dropdown-content {
+    display: none; /* Initially hide the dropdown content */
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+/* Dropdown content links */
+header .dropdown-content a {
+    color: black;
+    padding: 10px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* Show dropdown on hover */
+header .dropdown:hover .dropdown-content,
+header .dropdown-content:hover {
+    display: block; /* Keep the dropdown content visible when hovering over it */
+}
+
+/* Highlight dropdown button on hover */
+header .dropdown:hover .dropbtn {
+    background-color: #ddd;
+}
+
+header .dropdown:hover ~ .swiper {
+    pointer-events: none; /* Disable pointer events on the Swiper slider when hovering over the dropdown */
+}
+
+.search-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    padding-top: 1rem;
+    margin-left: 10%;
+}
+
+.search-container form {
+    display: flex;
+    align-items: center;
+}
+
+.search-container select {
+    padding: 8px;
+    border: 2px solid #0056b3; 
+    border-radius: 5px;
+    margin-right: 5px;
+    background-color: white; 
+}
+
+/* FILTER OPTION */
+.search-container input[type="text"] {
+    padding: 10px;
+    border: 2px solid #0056b3;
+    border-radius: 5px;
+    margin-right: 5px;
+    width: 300px; /* Set a width for the SEARCH BAR */
+}
+
+.search-container button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0056b3; 
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* HOVER EFFECTS */
+.search-container button:hover {
+    background-color: blue;
+    color: white; 
+}
+
+.search-container select:hover {
+    border-color: blue;
+}
+
+.search-container input[type="text"]:hover {
+    border-color: blue;
+}
+
+header a {
+    color: black;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+header .logo {
+    margin-right: 10px;
+    margin-left: -20px;
+}
+
+header .logo a {
+    background-image: url("Images/LOGOREFINED2.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: block;
+    height: 30px;
+    position: relative;
+    top: -5px;
+    text-indent: -999999px;
+    width: 100px;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+li {
+    display: inline-block;
+    margin-left: 20px;
+    gap: 10px;
+}
+
+@media screen and (max-width: 1445px) {
+    header {
+        flex-direction: column; /* <-- Stack UL and search-container vertically */
+        align-items: center; /* Center items horizontally */
+    }
+
+    header ul {
+        flex-direction: row; /* Make the UL items vertical too */
+        align-items: center;
+        gap: 10px;
+    }
+
+    .search-container {
+        width: 100%;
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .search-container form {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .search-container input[type="text"] {
+        width: 80%;
+        max-width: 400px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .input1 {
+        width: 16vw;   
+        margin-left: 0px;
+    }
+
+
+    p {
+        font-size: 3vw;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: flex-start; /* Optional: makes items align left */
+    }
+    header .logo {  
+        display: flex;
+        justify-content: center;
+        flex: 100%;
+        margin: 0 0 10px 0; /* Adjust spacing below the logo */
+    }
+    li {
+        display: flex;
+        justify-content: center;
+        margin-left: 0; 
+        flex: 10%;
+    }
+
+    select {
+        width: fit-content;
+    }
+    select {
+        width: auto;
+        min-width: 80px; /* Prevent too small */
+    }
+}
+
+/* ADS SECTION */
+.ads {
+    display: flex;
+    justify-content: center;
+}
+.ads a img {
+    width: 600px;
+    height: 300px;
+}
+
+/* PARA DI MABALIW SI CSS PANG SURE LNG*/
+.image-list .image-item {
+    list-style: none;
+}
+
+
+/* SA ADS SWIPER SHITS TOH*/
+.image-wrapper {
+    max-width: 1100px;
+    height: 550px;
+    margin: 0px 60px 35px;
+    padding: 20px 10px;
+    overflow: hidden;
+}
+
+
+/* LAGAYAN NG BAKS TO PERD*/
+.image-list .image-item .image-link {
+    user-select: none;
+    display: block;
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    border: 2px solid transparent;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.05);
+    transition: 0.2s ease;
+}
+
+/* KAPAG HINOLD NG USER YUNG CURSOR MAGIGING KAMAY try mo */
+.image-list .image-item .image-link:visited {
+    cursor: grabbing;
+}
+
+.image-list .image-item .image-link:hover {
+    border-color: blue;
+}
+
+/* PANG SMOOTHEN NG LOOB TO PERD*/
+.image-list .image-link .SlideImage {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* PANG SMOOTH TO NG PRODUCT MERCH NAMES NUNG PROMO PERD*/
+.image-list .image-link .badge {
+    color: blue;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin: 16px 0 18px;
+    background: lightblue;
+    width: fit-content;
+    border-radius: 50px;
+}
+
+/* PANG SMOOTH NG PRODUCT TITLE*/
+.image-list .image-link .image-title {
+    font-size: 1.19rem;
+    color: black;
+    font-weight: 600;
+}
+
+
+
+/* COLORS OF BADGES/PRODUCT NAMES */
+.image-list .image-link .badge.bathroom {
+    color: orange;
+    background: #FFE3D2;
+}
+
+.image-list .image-link .badge.tiles {
+    color: green;
+    background: #D6F8D6;
+}
+
+.image-list .image-link .badge.tools {
+    color: Brown;
+    background: #FFF3CD;
+}
+
+/* SA PAGINATION TOH PERDS*/
+.image-wrapper .swiper-pagination-bullet {
+    height: 13px;
+    width: 13px;
+    opacity: 0.5;
+    background: gray;
+}
+.image-wrapper .swiper-pagination-bullet-active {
+    opacity: 1;
+}
+
+.image-wrapper .swiper-slide-button {
+    color: gray;
+    margin-top: -50px;
+    width: 50px;
+    height: 50px;
+    background: transparent;
+}
+
+/* MOBILE SETTINGS */
+@media screen and (max-width: 768px) {
+    .card-wrapper {
+        margin: 0 10px 25px;
+    }
+
+    .card-wrapper .swiper-slide-button {
+        display: none;
+    }
+}
+
+
+/* Featured products */
+.productInfo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    padding: 0 5%;
+    color: black;
+    padding-top: 100px;
+    
+}
+
+
+.productInfo figure img {
+    border: 1px solid white;
+    height: 300px;
+    width: 300px;
+    transition: 0.5s;
+}
+
+.productInfo figure img:hover {
+    transform: scale(1.05);
+}
+
+.productInfo .fProduct {
+    color: black;
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
+    line-height: 60px;
+    position: relative;
+}
+
+.fProduct::after {
+    content: '';
+    background: rgb(9, 9, 87);
+    width: 80px;
+    height: 5px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.fProduct2 {
+    color: black;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+    line-height: 60px;
+    position: relative;
+}
+
+.fProduct2::after {
+    content: '';
+    background: rgb(9, 9, 87);
+    width: 80px;
+    height: 5px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+
+.slider {
+    position: relative;
+    background-color: white;
+    overflow: hidden;
+    width: 100%;
+    height: 500px;
+}
+
+.sliderFig {
+    position: relative;
+    display: flex;
+    animation: slide 20s infinite;
+    width: 400%; 
+}
+
+.slide {
+    width: 25%;
+    flex-shrink: 0;
+    height: 500px;
+}
+
+.slide img {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+@media screen and (max-width: 1000px) {
+    .slide img {
+        object-fit: cover; 
+        width: 100%;        
+        height: 100%;       
+    }
+}
+
+
+
+@keyframes slide {
+    0%   { left: -2.1%; }
+    20%  { left: -2.1%; }
+    25%  { left: -102.1%; }
+    45%  { left: -102.1%; }
+    50%  { left: -202.1%; }
+    70%  { left: -202.1%; }
+    75%  { left: -302.1%; }
+    95%  { left: -302.1%; }
+    100% { left: -2%; }
+}
+
+
+/* FOOTER */
+.footer {
+    background-color: white;
+    padding: 40px 20px;
+    font-size: 14px;
+    color: black;
+    padding: 10%;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-top: 100px;
+  }
+  
+  .footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+  }
+  
+  .help-section {
+    flex: 1 1 300px;
+  }
+  
+  .help-section h2 {
+    margin-top: 0;
+  }
+  
+  .contact-method {
+    display: flex;
+    align-items: flex-start;
+    margin: 10px 0;
+  }
+  
+  .contact-method .icon {
+    font-size: 24px;
+    margin-right: 10px;
+    line-height: 1.4;
+  }
+  
+  .footer-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    flex: 2 1 600px;
+  }
+  
+  .footer-columns div {
+    min-width: 150px;
+  }
+  
+  .footer-columns h4 {
+    margin-bottom: 10px;
+  }
+  
+  .footer-columns ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-columns li {
+    margin-bottom: 6px;
+  }
+  
+  .payments img {
+    height: 30px;
+    margin: 5px;
+    vertical-align: middle;
+  }
+  
+  .socials span {
+    font-size: 20px;
+    margin-right: 10px;
+    display: inline-block;
+    margin-top: 5px;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 13px;
+    color: #777;
+  }
+
+
+
+
+
+.map iframe {
+    width: 100%;
+    max-width: 100%;
+    height: 500px;
+    border: none;
+}
+
+
+@media screen and (min-width: 768px) {
+    .map iframe {
+        height: 500px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .map iframe {
+        height: 500px;
+    }
+}
+
+
+
+/* PRODUCT PAGE */
+
+h2 {
+    color: #2b5c85;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+  }
+
+  th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+  }
+
+  th {
+    background-color: #2b5c85;
+    color: white;
+    max-width: 200px;
+    text-overflow: ellipsis;
+  }
+
+  th, td {
+    max-width: 200px;
+    width: 200px;
+    overflow: hidden;
+  }
+
+  td:first-child, th:first-child {
+    text-align: center;
+  }
+
+  tr:hover {
+    background-color: #f1f1f1;
+  }
+
+
+/* ADMIN DASHBOARD */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.tab {
+    width: 100%; overflow-x: auto;
+    display: none;
+}
+.tab.active {
+    display: block;
+}
+.tab-buttons {
+    display: flex;
+}
+
+/* Button Color Variations */
+button.tab-btn {
+    background-color: #2b5c85;
+    color: white;
+    margin: 5px;
+}
+
+button.tab-btn.active {
+    background-color: #1f4569; /* Darker shade for active tabs */
+}
+
+button:hover {
+    background-color: #1f4569;
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+button:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(43, 92, 133, 0.5); /* Highlight on focus */
+}
+
+
+/* Add Item Button */
+button.add-item-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+button.add-item-btn:hover {
+    background-color: #45a049;
+}
+
+/* Update Button */
+button.update-btn {
+    background-color: #ff9800;
+    color: white;
+}
+
+button.update-btn:hover {
+    background-color: #fb8c00;
+}
+
+/* Delete Button */
+button.delete-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+button.delete-btn:hover {
+    background-color: #e53935;
+}
+
+/* Modal Buttons */
+
+
+/* Style for buttons inside forms to maintain layout consistency */
+form button {
+    background-color: #2b5c85;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #1f4569;
+}
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* Enable scrolling if needed */
+    background-color: rgba(0, 0, 0, 0.4); /* Faded background */
+    padding-top: 60px;
+}
+
+/* Modal Content */
+.modal-content {
+    background-color: white;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Close Button */
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Modal Header */
+h2 {
+    color: #2b5c85;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Form Labels */
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    color: #333;
+}
+
+/* Modal Header */
+.modal h2 {
+    color: #549fdd;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Form Labels */
+.modal label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    color: white;
+}
+
+/* Form Inputs */
+.modal input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Submit Button */
+.modal button[type="submit"] {
+    background-color: #2b5c85;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.modal button[type="submit"]:hover {
+    background-color: #1f4b6b;
+}
+
+/* Modal Button for closing the modal */
+.modal button.close-modal {
+    background-color: #f44336;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.modal button.close-modal:hover {
+    background-color: #e53935;
+}
+
+/* Add any extra styling for better alignment of form elements */
+.modal form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Styling for input fields inside modal */
+.modal input[type="text"] {
+    padding: 10px;
+    margin: 8px 0;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Styling for the main container */
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Styling for table headers */
+.container th {
+    padding: 12px 15px;
+    text-align: left;
+    background-color: #f4f4f4;
+}
+
+/* Styling for table rows */
+.container td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Table border styles */
+.container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+/* Button styles for creating/updating items (outside modal) */
+.container button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.container button:hover {
+    background-color: #45a049;
+}
+
+/* Additional hover effects for items in the table */
+.container tr:hover {
+    background-color: #f1f1f1;
+}
+
+.login {
+    color: white;
+    display: flex;
+    gap: 10px;
+    height: 30px;
+    align-items: center;
+    padding-left: 10px;
+    background-color: rgb(9, 9, 87);
+}
+
+.login p {
+    margin-right: 20px;
+}
+
+.login input{
+    color: white;
+    outline: none;
+    margin-left: 5px;
+    border-radius: 5px;
+    border: 2px solid white;
+    background: transparent;
+    transition: 0.1s ease;
+    padding-left: 10px;
+}
+
+.login input::placeholder{
+    color: rgba(255, 255, 255, 0.711);
+}
+
+.loginBtn button{
+    color: white;
+    background-color: black;
+    border-radius: 5px;
+}
+
+.loginBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    text-align: center;
+    height: 20px;
+    color: rgb(9, 9, 87);
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+ 
+.logout {
+    position: fixed;
+    bottom: 10px; 
+    right: 10px; 
+    z-index: 1000; 
+}
+
+.logout ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.logout .nav a {
+    background-color: rgb(40, 40, 200); /* Button color */
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.logout .nav a:hover {
+    background-color: rgb(26, 6, 92); /* Hover effect */
+}
+
+.adminDashboard{
+    margin-left: 30px;
+} 
+
+
+@media screen and (max-width: 706px) {
+    
+
+    .table td{
+        width: 100%;
+        font-size: 2vw;
+    }
+
+    .table th{
+        width: 100%;
+        font-size: 2vw;
+    }
+
+    .tab-buttons {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .table button {
+        font-size: 2vw;
+    }
+}
+
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+
+.Form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 102, 204, 0.2);
+    width: 50%;
+    margin-top: 50px;
+    position: 0;
+}
+
+.Form h1 {
+    color: black;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.Form input,
+.Form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #b3d4fc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.Form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.Form button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.Form button:hover {
+    background: #0056b3;
+}
